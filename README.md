@@ -1,4 +1,4 @@
-# Kaapi Kart — Xeno Implementation Assignment
+# Kaapi Kart
 
 ## Overview
 End-to-end implementation planning and customer-data analysis for Kaapi Kart, a retail business with 12 stores across Bangalore and Chennai and a Shopify website.
