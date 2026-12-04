@@ -1,0 +1,6 @@
+Customer_ID,Name,Mobile,Email,Date_of_birth,City,Source,WhatsApp_opt_in,Merged_Source_IDs,Data_Quality_Flags,Campaign_Eligibility_Notes
+C001,Ananya Rao,9876543210,ananya.rao@gmail.com,1998-03-14,Bangalore,Store – Indiranagar; Website,Yes,"C001, C003",Normalized C003 mobile (stripped 91); standardized DOBs to ISO YYYY-MM-DD; merged duplicate profile,Eligible for WhatsApp and omnichannel loyalty
+C005,Karthik,9003456789,,,Chennai,Store – Adyar,Yes,C005,Retained valid-mobile profile; Email & DOB blank/flagged pending client input; capitalized City,Eligible for WhatsApp; birthday bonus inactive until DOB supplied
+C006,Meera Iyer,9123456780,meera.iyer@outlook.com,,Chennai,Website,Yes,C006,Retained valid-mobile profile; cleared/flagged invalid future DOB (05-11-2027) pending client verification,Eligible for WhatsApp; birthday bonus inactive until valid DOB supplied
+C009,Sneha Reddy,7012345678,sneha.reddy@gmail.com,1997-12-09,Hyderabad,Website,No,C009,Standardized DOB to ISO YYYY-MM-DD; out-of-store-footprint city (Hyderabad Website),Suppressed from WhatsApp (opt-in No) & store-only offers; no assumed SMS consent
+C010,Vikram J,8123456789,vikram.j@gmail.com,1992-08-18,Bangalore,Store – Koramangala,Yes,C010,Standardized DOB to ISO YYYY-MM-DD,Eligible for WhatsApp and omnichannel loyalty
